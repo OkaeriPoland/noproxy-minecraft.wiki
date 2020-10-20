@@ -2,7 +2,7 @@ Po instalacji wtyczki w folderze ``./plugins/NoProxy/`` wygeneruje się plik ``c
 
 ```yaml
 # Klucz prywatny API
-token: "0f07cf80-d745-47b7-895d-b2dcc7720020"
+token: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
 
 # Wiadomosci
 message-prefix: "&f&lNo.Proxy&7: "
