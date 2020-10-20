@@ -4,10 +4,11 @@ Webhooki to dodatkowa funkcja wtyczki. Pozwala skonfigurować powiadomienia Dis
 ```yaml
 webhooks:
 - url: 'xyz'
-  method: 'GET' # lub GET (opcjonalne), domyslnie GET
+  method: 'POST' # POST lub GET (opcjonalne), domyslnie GET
   content: '' # cialo zapytania (wysylane tylko przy method POST)
 - url: 'xyz'
-  method: 'GET'
+  method: 'POST'
+- url: 'xyz'
 ```
 
 ### Dostępne zmienne (zgodnie z dokumentacją json api) [format: {nazwa}, np. {nick}, {general.ip}]
