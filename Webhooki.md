@@ -1,5 +1,15 @@
 Webhooki to dodatkowa funkcja wtyczki. Pozwala skonfigurować powiadomienia Discord lub między praktycznie dowolnymi mikroserwisami. System obsługuje zapytania typu GET oraz POST ze zmiennymi działającymi zarówno w linku jak i w ciele zapytania.
 
+### Struktura konfiguracji
+```yaml
+webhooks:
+- url: 'xyz'
+  method: 'GET' # lub GET (opcjonalne), domyslnie GET
+  content: '' # cialo zapytania (wysylane tylko przy method POST)
+- url: 'xyz'
+  method: 'GET'
+```
+
 ### Dostępne zmienne (zgodnie z dokumentacją json api) [format: {nazwa}, np. {nick}, {general.ip}]
 - nick
 - general.ip
@@ -48,6 +58,7 @@ Webhooki to dodatkowa funkcja wtyczki. Pozwala skonfigurować powiadomienia Dis
 ```
 
 #### Przykład (POST z body json) [Discord, wystarczy zmienić url]
+```yaml
 - url: 'https://discord.com/api/webhooks/xxx/yyy'
   method: POST
   content: |-
@@ -115,3 +126,4 @@ Webhooki to dodatkowa funkcja wtyczki. Pozwala skonfigurować powiadomienia Dis
         ]
       }]
      }
+```
