@@ -1,5 +1,5 @@
 Po instalacji wtyczki w folderze ``./plugins/NoProxy/`` wygeneruje się plik ``config.yml``. Należy ustawić wartości zgodnie z poniższymi instrukcjami:
- 
+
 ```yaml
 # Klucz prywatny API
 token: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
